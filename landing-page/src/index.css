@@ -1,0 +1,126 @@
+@import "tailwindcss";
+
+:root {
+  /* Concept 3: Warm Editorial Indian Fintech - Soft Ivory + Deep Teal + Warm Amber */
+  --color-bg-primary: #faf8f5;
+  --color-bg-secondary: #ffffff;
+  --color-bg-card: #ffffff;
+  --color-bg-glass: rgba(255, 255, 255, 0.9);
+
+  --color-indigo-500: #0f766e;
+  --color-indigo-600: #115e59;
+  --color-gold-400: #d97706;
+  --color-gold-500: #b45309;
+  --color-gold-600: #92400e;
+  --color-emerald-400: #0f766e;
+  --color-emerald-500: #0d9488;
+
+  --color-text-primary: #0f172a;
+  --color-text-secondary: #334155;
+  --color-text-muted: #64748b;
+
+  --color-border-subtle: rgba(15, 23, 42, 0.08);
+  --color-border-strong: rgba(15, 118, 110, 0.3);
+
+  /* Gradients */
+  --gradient-gold: linear-gradient(135deg, #0f766e 0%, #0d9488 60%, #d97706 100%);
+  --gradient-navy: linear-gradient(180deg, #faf8f5 0%, #f3efe8 100%);
+  --gradient-card: linear-gradient(145deg, #ffffff 0%, #faf8f5 100%);
+
+  /* Typography */
+  --font-display: 'Space Grotesk', sans-serif;
+  --font-sans: 'DM Sans', sans-serif;
+
+  /* Shadows & Radii */
+  --shadow-gold: 0 12px 30px -8px rgba(79, 70, 229, 0.38);
+  --shadow-card: 0 20px 45px -15px rgba(15, 23, 42, 0.08);
+  --radius-card: 1.5rem;
+  --radius-pill: 9999px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: var(--font-sans);
+  background-color: var(--color-bg-primary);
+  color: var(--color-text-primary);
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--gradient-navy);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, .font-display {
+  font-family: var(--font-display);
+  letter-spacing: -0.02em;
+}
+
+.text-gold-gradient {
+  background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 50%, #059669 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.bg-gold-gradient {
+  background: var(--gradient-gold);
+}
+
+.glass-panel {
+  background: var(--color-bg-glass);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid var(--color-border-subtle);
+  box-shadow: var(--shadow-card);
+}
+
+.btn-gold {
+  background-color: #0f766e;
+  color: #ffffff;
+  font-weight: 700;
+  border-radius: var(--radius-pill);
+  box-shadow: 0 10px 25px -6px rgba(15, 118, 110, 0.4);
+  transition: background-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.btn-gold:hover {
+  background-color: #115e59;
+  transform: translateY(-2px);
+  box-shadow: 0 14px 30px -6px rgba(17, 94, 89, 0.5);
+}
+
+@keyframes mkf-marquee {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-mkf-marquee {
+  animation: mkf-marquee 40s linear infinite;
+}
+
+.animate-mkf-marquee:hover {
+  animation-play-state: paused;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+::-webkit-scrollbar-thumb {
+  background: #4f46e5;
+  border-radius: 4px;
+}
